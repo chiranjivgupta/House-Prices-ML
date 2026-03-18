@@ -1,0 +1,17 @@
+feature,importance
+living area,0.33628635565759535
+grade of the house,0.2943970037407732
+Built Year,0.09115713647616594
+living_area_renov,0.06095388724674175
+lot_area_renov,0.03592309005110659
+lot area,0.032862982094180024
+Area of the house(excluding basement),0.03208954202838629
+number of views,0.029799075749016142
+number of bathrooms,0.021548671775921954
+Distance from the airport,0.01943020213151862
+Area of the basement,0.013729465762525745
+number of bedrooms,0.0080216345011783
+condition of the house,0.007347786534079521
+Renovation Year,0.005683642340773108
+Number of schools nearby,0.005511432859669623
+number of floors,0.005258091050367704
